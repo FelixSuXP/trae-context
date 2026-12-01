@@ -8,7 +8,7 @@
 - 固定提交：9e221195ac7c02cff9a21311dda6d61f50cf50d3（0.85.1）
 - Copyright 2025 bowenliang123
 - 许可：Apache License 2.0
-- 当前 0.4.0 参考其上下文/计量分离、只读观察与来源追溯思路，并参考其截图中的紧凑卡片、统计环图、图例、跨会话总览、趋势联动与上下文浏览布局；使用原生 DOM/CSS 独立实现，未直接复制其宿主或界面源码。
+- 早期 0.4.0 参考其上下文/计量分离、只读观察与来源追溯思路及界面布局。当前界面使用 Vue 3 + Tailwind；后续改编的圆环算法与样式单独列于下方 dsh-context 0.85.1 条目，并保留其 Apache-2.0 许可。
 
 主页面入口参考本机 AiDO WorkFlow 的标准 VS Code API 用法（createWebviewPanel、ViewColumn.One、reveal 与 retainContextWhenHidden），独立实现原生轻量入口与页面复用，未复制其业务代码或页面。
 
