@@ -1,0 +1,21 @@
+name: 功能建议 / Feature request
+description: 提出使用场景或改进建议 / Suggest an improvement
+title: "[建议] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景与问题 / Use case and problem
+      description: 请使用通用场景或示例数据，避免个人与业务敏感信息。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 希望的行为 / Desired behavior
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 当前替代方式 / Current workaround
